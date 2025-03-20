@@ -378,8 +378,6 @@ std::ostream& operator<<(std::ostream& os, Range value) {
       return os << "1 (broadcast)";
     case Range::kFull:
       return os << "2 (full)";
-    case Range::kDerived:
-      return os << "3 (defined by MatrixCoefficients/TransferCharacteristics)";
     default:
       return PrintUnknownEnumValue(os, value);
   }

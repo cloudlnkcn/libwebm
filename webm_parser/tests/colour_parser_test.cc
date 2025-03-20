@@ -206,7 +206,7 @@ TEST_F(ColourParserTest, CustomValues) {
 
       0x55, 0xB9,  // ID = 0x55B9 (Range).
       0x81,  // Size = 1.
-      0x03,  // Body (value = 3 (derived)).
+      0x02,  // Body (value = 2 (full)).
 
       0x55, 0xBA,  // ID = 0x55BA (TransferCharacteristics).
       0x81,  // Size = 1.
@@ -261,7 +261,7 @@ TEST_F(ColourParserTest, CustomValues) {
   EXPECT_EQ(static_cast<std::uint64_t>(2), colour.chroma_siting_y.value());
 
   EXPECT_TRUE(colour.range.is_present());
-  EXPECT_EQ(Range::kDerived, colour.range.value());
+  EXPECT_EQ(Range::kFull, colour.range.value());
 
   EXPECT_TRUE(colour.transfer_characteristics.is_present());
   EXPECT_EQ(TransferCharacteristics::kGamma22curve,

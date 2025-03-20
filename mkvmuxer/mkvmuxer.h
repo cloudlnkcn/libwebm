@@ -466,7 +466,6 @@ class Colour {
     kUnspecifiedCr = 0,
     kBroadcastRange = 1,
     kFullRange = 2,
-    kMcTcDefined = 3,  // Defined by MatrixCoefficients/TransferCharacteristics.
   };
   enum TransferCharacteristics {
     kIturBt709Tc = 1,

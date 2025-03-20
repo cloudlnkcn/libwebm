@@ -630,11 +630,6 @@ enum class Range : std::uint64_t {
    Full range (no clipping).
    */
   kFull = 2,
-
-  /**
-   Defined by MatrixCoefficients/TransferCharacteristics.
-   */
-  kDerived = 3,
 };
 
 /**
