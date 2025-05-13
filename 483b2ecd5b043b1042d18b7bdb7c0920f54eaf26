@@ -22,6 +22,30 @@
       },
       "revId": "483b2ecd5b043b1042d18b7bdb7c0920f54eaf26",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0ce3277_2b997100",
+        "filename": "mkvmuxer/mkvmuxer.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 3591,
+      "author": {
+        "id": 1002219
+      },
+      "writtenOn": "2025-05-13T18:43:43Z",
+      "side": 1,
+      "message": "\u003e optional: this can be simplified with the two `if` condition merged\n\nDone. I reorganized this and didn\u0027t consider the final structure.",
+      "parentUuid": "996f212e_41e1f467",
+      "range": {
+        "startLine": 3586,
+        "startChar": 4,
+        "endLine": 3591,
+        "endChar": 5
+      },
+      "revId": "483b2ecd5b043b1042d18b7bdb7c0920f54eaf26",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
