@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c45be130_1d89696b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002219
+      },
+      "writtenOn": "2025-10-01T23:59:57Z",
+      "side": 1,
+      "message": "I think any comments I would make in the test would be about modernization, but otherwise the new code is consistent with the file.",
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e681788_0788852f",
+        "filename": "mkvmuxer/mkvmuxer.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 816,
+      "author": {
+        "id": 1002219
+      },
+      "writtenOn": "2025-10-01T23:59:57Z",
+      "side": 1,
+      "message": "add `\u003calgorithm\u003e`.",
+      "range": {
+        "startLine": 816,
+        "startChar": 29,
+        "endLine": 816,
+        "endChar": 37
+      },
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc290779_395d065b",
+        "filename": "mkvmuxer/mkvmuxer.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 850,
+      "author": {
+        "id": 1002219
+      },
+      "writtenOn": "2025-10-01T23:59:57Z",
+      "side": 1,
+      "message": "`auto` (here and line 981)?",
+      "range": {
+        "startLine": 850,
+        "startChar": 13,
+        "endLine": 850,
+        "endChar": 33
+      },
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f40af6c9_fdf1a1f7",
+        "filename": "mkvmuxer/mkvmuxer.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1002219
+      },
+      "writtenOn": "2025-10-01T23:59:57Z",
+      "side": 1,
+      "message": "I guess this is consistent with the rest of the library. They could be `std::unique_ptr\u003c\u003e`, but https://issues.webmproject.org/400766945.",
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
