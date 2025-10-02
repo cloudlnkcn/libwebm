@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bc6b4658_9edf4d48",
+        "filename": "mkvmuxer/mkvmuxer.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 816,
+      "author": {
+        "id": 1002174
+      },
+      "writtenOn": "2025-10-02T15:51:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e681788_0788852f",
+      "range": {
+        "startLine": 816,
+        "startChar": 29,
+        "endLine": 816,
+        "endChar": 37
+      },
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fc290779_395d065b",
         "filename": "mkvmuxer/mkvmuxer.cc",
         "patchSetId": 4
@@ -66,6 +90,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "7cc5f363_13fcbd3d",
+        "filename": "mkvmuxer/mkvmuxer.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 850,
+      "author": {
+        "id": 1002174
+      },
+      "writtenOn": "2025-10-02T15:51:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "fc290779_395d065b",
+      "range": {
+        "startLine": 850,
+        "startChar": 13,
+        "endLine": 850,
+        "endChar": 33
+      },
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "f40af6c9_fdf1a1f7",
         "filename": "mkvmuxer/mkvmuxer.h",
         "patchSetId": 4
@@ -77,6 +125,24 @@
       "writtenOn": "2025-10-01T23:59:57Z",
       "side": 1,
       "message": "I guess this is consistent with the rest of the library. They could be `std::unique_ptr\u003c\u003e`, but https://issues.webmproject.org/400766945.",
+      "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9ecc829_00a20352",
+        "filename": "mkvmuxer/mkvmuxer.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1002174
+      },
+      "writtenOn": "2025-10-02T15:51:13Z",
+      "side": 1,
+      "message": "Ack, i will leave this to that bug.",
+      "parentUuid": "f40af6c9_fdf1a1f7",
       "revId": "d3f09a4e687335efdb23e0929c260faa67aced1f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
